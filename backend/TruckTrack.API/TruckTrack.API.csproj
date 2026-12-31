@@ -4,7 +4,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <UserSecretsId>f7b56026-4d4b-4bad-92ac-c8444674ec25</UserSecretsId>
+    <UserSecretsId>trucktrack-assignment-auth</UserSecretsId>
     <NoWarn>$(NoWarn);NU1903</NoWarn>
   </PropertyGroup>
 
